@@ -1,0 +1,7 @@
+Version 2
+- Fixed a possible crash with the Orcish light cuirass (normal, rust and steel) on male characters whose weight is between 0 and 100. Its thin and heavy meshes did not match, so the game read past the end of the mesh.
+- Repaired the unused Gorek cuirass mesh, which had the same fault. Nothing in Lordbound uses it.
+- Checked all 157 thin/heavy mesh pairs in the patch. No others are mismatched.
+
+Version 1
+- First release: 16 fixes, missing textures and models, and all 3,045 old-format meshes converted to SE.

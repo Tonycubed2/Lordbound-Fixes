@@ -238,3 +238,14 @@ Result: nothing in Lordbound shows purple any more; 15 detail maps and 26 models
 ------------------------------------------------------------
 All 3,045 of Lordbound's old-format (LE) meshes converted with SSE NIF Optimizer, plus the 10 LE meshes in
 Lordbound Fixes; all checked as SE format afterwards and merged into Lordbound Fixes\meshes (3,058 meshes).
+
+7. MESH PAIRS (version 2)
+------------------------------------------------------------
+The game blends the _0 (thin) and _1 (heavy) mesh of an armor piece by piece and point by point, without checking that
+both have the same number of points. All 157 pairs in Lordbound Fixes\meshes were checked; 2 did not match and were repaired:
+   meshes\armor\drv_orclight\m\cuirassm_0.nif: trousers had 309 points, the heavy file has 287. Used by
+      DrV_ArmorOrcishLightCuirass, DrV_ArmorOrcishLightRustCuirass and DrV_ArmorOrcishLightSteelCuirass on males.
+      Now has the heavy file's structure and its own thin shape.
+   meshes\armor\drv_gorek\drv_gorekcuiras_1.nif: 3,970 points against 1,810, with leftovers at floor level.
+      No record in Lordbound uses this mesh, so players never saw it.
+Checked by running the same steps the game uses. Not tested in game.

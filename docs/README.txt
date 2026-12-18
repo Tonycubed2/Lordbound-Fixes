@@ -56,6 +56,9 @@ WHAT IS FIXED (cause found in the data before changing anything)
   loose loot; it is now a static decoration with the same model.
 - Removed the Golden Sparks, Disintegrate the Undead and Fierce Flames spell tomes from the
   developers' Core Team Armoury test room (their effects use textures Lordbound never shipped).
+- Orcish light cuirass (normal, rust and steel) on male characters: its thin and heavy meshes did not
+  match (309 against 287 points in the trousers). On anyone with a weight between 0 and 100 the game
+  read past the end of the mesh, which can crash it. The two now match. (New in version 2.)
 - Door landing spots: Garshakur Tailor exit and Putrid Cove Retreat entrance.
 - Getting back into the valley: the Mor Khazgur Passage gate needs Mogus's key. His scene unlocks it
   once, but the tunnel resets after about 10 days away, which relocked it and shut you out. The gate
